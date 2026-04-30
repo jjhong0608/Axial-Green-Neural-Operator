@@ -1,0 +1,11 @@
+numpy
+plotly
+rich
+safetensors
+scipy
+torch
+
+[dev]
+mypy
+pytest
+ruff

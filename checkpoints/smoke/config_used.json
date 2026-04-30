@@ -1,0 +1,47 @@
+{
+  "dataset": {
+    "grid_size": 17,
+    "train_samples": 32,
+    "val_samples": 8,
+    "test_samples": 8,
+    "coefficient_mode": "smooth_sine",
+    "forcing_mode": "manufactured_solution",
+    "coefficient_amplitude": 0.25,
+    "seed": 0,
+    "dtype": "float64"
+  },
+  "model": {
+    "in_channels": 9,
+    "out_channels": 1,
+    "width": 24,
+    "depth": 2,
+    "hidden_dim": 48,
+    "activation": "gelu",
+    "use_bias": true,
+    "dropout": 0.0,
+    "use_output_envelope": true,
+    "kernel": {
+      "residual_type": "line_deeponet",
+      "use_analytic_wrap": true,
+      "use_x_kernel": true,
+      "use_y_kernel": true,
+      "learnable_lambdas": false,
+      "lambda_x": 1.0,
+      "lambda_y": 1.0,
+      "integration_rule": "simpson"
+    },
+    "dtype": "float64"
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "epochs": 5,
+    "batch_size": 4,
+    "device": "cpu",
+    "log_interval": 1,
+    "integration_rule": "simpson"
+  },
+  "pipeline": {
+    "save_every_epochs": 0,
+    "make_plots": true
+  }
+}

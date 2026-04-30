@@ -1,0 +1,14 @@
+2026-04-30 10:48:08,389 - train.py:26 - run - INFO - Loaded config: configs/default.json
+2026-04-30 10:48:08,393 - train.py:27 - run - INFO - Work directory: checkpoints/smoke
+2026-04-30 10:48:08,394 - runner.py:25 - run - INFO - Creating manufactured datasets
+2026-04-30 10:48:08,404 - runner.py:42 - run - INFO - Creating AxialGreenOperator
+2026-04-30 10:48:08,854 - trainer.py:63 - train - INFO - Starting training for 5 epochs
+2026-04-30 10:48:09,084 - trainer.py:74 - train - INFO - epoch=1 train_loss=6.300315e-05 train_rel_l2=4.949578e-01 val_loss=7.243044e-05 val_rel_l2=5.592894e-01 lr=1.000000e-03
+2026-04-30 10:48:09,297 - trainer.py:74 - train - INFO - epoch=2 train_loss=6.093293e-05 train_rel_l2=4.878084e-01 val_loss=5.257639e-05 val_rel_l2=4.795597e-01 lr=1.000000e-03
+2026-04-30 10:48:09,510 - trainer.py:74 - train - INFO - epoch=3 train_loss=5.757105e-05 train_rel_l2=4.724619e-01 val_loss=5.668458e-05 val_rel_l2=4.966984e-01 lr=1.000000e-03
+2026-04-30 10:48:09,722 - trainer.py:74 - train - INFO - epoch=4 train_loss=5.399495e-05 train_rel_l2=4.565643e-01 val_loss=5.206512e-05 val_rel_l2=4.771194e-01 lr=1.000000e-03
+2026-04-30 10:48:09,936 - trainer.py:74 - train - INFO - epoch=5 train_loss=5.297789e-05 train_rel_l2=4.535506e-01 val_loss=5.296663e-05 val_rel_l2=4.806067e-01 lr=1.000000e-03
+2026-04-30 10:48:09,953 - trainer.py:97 - train - INFO - test_loss=5.051042e-05 test_rel_l2=4.571444e-01
+2026-04-30 10:48:09,961 - trainer.py:169 - _save_checkpoint - INFO - Saved checkpoint: checkpoints/smoke/model.safetensors
+2026-04-30 10:48:09,962 - trainer.py:178 - _save_artifacts - INFO - Saved metrics: checkpoints/smoke/metrics.json
+2026-04-30 10:48:10,132 - trainer.py:199 - _save_artifacts - INFO - Saved Plotly artifacts in checkpoints/smoke
